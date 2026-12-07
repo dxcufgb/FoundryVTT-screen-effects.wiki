@@ -8,7 +8,7 @@ This integration is optional. If Dxcufgb's Debug Recorder is installed, Screen E
 
 - `overlay`: `built`, `inDom`, `placement`, `afterBoard`, `sidebarInsetPx`, `sidebarObserved`, `calmClass`
 - `motion`: `reducedMotion`, `osPrefersReduced`, `loopRunning`, `loopStarts`, `canvasSize`, `rebuildsAfterResize`
-- `watched`: `source` (`gmOff` / `lastControlled` / `controlled` / `characterToken` / `character` / `none`), `lastRefreshSource`, `found`, `type`, `tokenActor`, `controlledTokens`, `lastControlledSet`, `hasAssignedCharacter`, `isGM`
+- `watched`: `source` (`gmOff` / `lastControlled` / `controlled` / `characterToken` / `character` / `none`), `lastRefreshSource` (the same values, or `disabled` when **Show screen effects** is off), `found`, `type`, `tokenActor`, `controlledTokens`, `lastControlledSet`, `hasAssignedCharacter`, `isGM`
 - `conditions`: `statuses`, `otherStatuses`, `hasHp`, `hpFraction`, `deathFailures`, `exhaustion`, `exhaustionLevels`, `dnd5eConfig`, `computed`
 - `shown`
 - `canvases`: per effect, `on`, `fadingOut`, `hasContext`, `initialised`, `level`, `variant`, `step`
