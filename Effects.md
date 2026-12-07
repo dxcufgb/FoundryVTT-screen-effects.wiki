@@ -27,7 +27,7 @@ Effects combine (for example poisoned at low HP). The low HP effect starts at th
 
 ## Whose effects you see
 
-- **Whose effects:** the token you have selected. With several selected, the one you selected last. With none selected, your assigned character. Only tokens you own count.
+- **Whose effects:** the token you have selected. With several selected, the one you selected last. With none selected, your assigned character (players only; the GM has no assigned-character fallback). Only tokens you own count.
 - The GM sees no effects unless they turn on **Show effects to the GM** in [Settings](Settings) (then for the token the GM selects).
 
 ## On the screen
